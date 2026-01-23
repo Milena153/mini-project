@@ -1,0 +1,82 @@
+h2,p,a{
+  font-size: 28px;
+  text-decoration: none;
+  font-weight: 600;
+}
+body {
+  margin: 0;
+  background: #f5f6fa;
+}
+.site {
+  min-height: 100vh;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: #ffffff;
+  box-shadow: 0 22px 8px rgb(0 0 0 / 33%)
+}
+.header__logo {
+  margin: 0;
+  font-size: 22px;
+  color: #333;
+}
+nav {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+p{
+  text-align: center;
+  font-weight: 400;
+  
+}
+nav,a {
+  color: #555;
+}
+.content {
+  padding: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+.content__auth, .home {
+  background: #ffffff;
+  padding: 30px;
+  width: 400px;
+  border-radius: 8px;
+  text-align: center;
+}
+.content__btn {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  background: #4f46e5;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.content__btn:hover {
+  background: #4338ca;
+}
+.header__logout-btn{
+  padding: 12px;
+  border: none;
+  background: #ef4444;
+  color: white;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100px;
+}
+.header__logout-btn:hover {
+  background: #dc2626;
+}
+.link {
+  display: inline-block;
+  margin-top: 15px;
+  color: #4f46e5;
+  text-decoration: none;
+}
